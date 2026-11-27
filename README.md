@@ -12,7 +12,7 @@ Projetos demonstrativos. Clique para navegar.
 
 | [<img src="assets/telas/vendasimples.webp" alt="Vértice">](https://gut-o.github.io/trabalhos/vendasimples/) | [<img src="assets/telas/fluxo-caixa.webp" alt="Orbe">](https://gut-o.github.io/trabalhos/fluxo-caixa/) | [<img src="assets/telas/obraflow.webp" alt="Traço">](https://gut-o.github.io/trabalhos/obraflow/) |
 | :---: | :---: | :---: |
-| **Vértice**: compras entre empresas | **Orbe**: fluxo de caixa | **Traço**: gestão de obra |
+| **Vértice**: fábrica de drinks | **Orbe**: fluxo de caixa | **Traço**: gestão de obra |
 | [<img src="assets/telas/propostaflow.webp" alt="Acordo">](https://gut-o.github.io/trabalhos/propostaflow/) | [<img src="assets/telas/casa-origem.webp" alt="Casa Origem">](https://gut-o.github.io/landings/casa-origem/) | [<img src="assets/telas/lex-advocacia.webp" alt="Léx">](https://gut-o.github.io/landings/lex-advocacia/) |
 | **Acordo**: propostas comerciais | **Casa Origem**: arquitetura | **Léx**: advocacia |
 
